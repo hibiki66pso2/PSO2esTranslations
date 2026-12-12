@@ -2121,6 +2121,13 @@
 		"tr_explain": ""
 	},
 	{
+		"assign": "18010107",
+		"jp_text": "ゼヒト・フランヴェルライフル",
+		"tr_text": "",
+		"jp_explain": "",
+		"tr_explain": ""
+	},
+	{
 		"assign": "18010118",
 		"jp_text": "クローディムライフル",
 		"tr_text": "",
@@ -2172,6 +2179,13 @@
 	{
 		"assign": "18010127",
 		"jp_text": "アインデールライフル",
+		"tr_text": "",
+		"jp_explain": "",
+		"tr_explain": ""
+	},
+	{
+		"assign": "18010128",
+		"jp_text": "フォルティーガライフル",
 		"tr_text": "",
 		"jp_explain": "",
 		"tr_explain": ""
@@ -2305,6 +2319,27 @@
 	{
 		"assign": "18010183",
 		"jp_text": "レアレンスライフルⅡ",
+		"tr_text": "",
+		"jp_explain": "",
+		"tr_explain": ""
+	},
+	{
+		"assign": "18010191",
+		"jp_text": "エピス・イリニオンライフルⅤ",
+		"tr_text": "",
+		"jp_explain": "",
+		"tr_explain": ""
+	},
+	{
+		"assign": "18010193",
+		"jp_text": "レクシオライフルⅡ",
+		"tr_text": "",
+		"jp_explain": "",
+		"tr_explain": ""
+	},
+	{
+		"assign": "18010194",
+		"jp_text": "レアレンスライフルⅢ",
 		"tr_text": "",
 		"jp_explain": "",
 		"tr_explain": ""
